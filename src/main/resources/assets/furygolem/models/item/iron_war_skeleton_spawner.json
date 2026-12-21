@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "furygolem:item/iron_war_skeleton_spawner"
+  }
+}

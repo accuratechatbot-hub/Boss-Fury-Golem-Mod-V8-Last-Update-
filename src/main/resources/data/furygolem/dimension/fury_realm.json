@@ -1,0 +1,26 @@
+{
+  "type": "furygolem:fury_realm",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "furygolem:fury_wastes",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "minecraft:blackstone",
+          "height": 48
+        },
+        {
+          "block": "minecraft:lava",
+          "height": 7
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

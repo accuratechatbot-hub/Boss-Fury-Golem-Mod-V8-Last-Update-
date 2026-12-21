@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "furygolem:item/hellfire_pigman_spawner"
+  }
+}
